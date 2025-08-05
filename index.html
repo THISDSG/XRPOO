@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>XRPOO – The Caffeinated Meme Coin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #c28e30;
+      --dark: #3a2e27;
+      --white: #ffffff;
+      --text-light: #ffffff;
+      --text-dark: #3a2e27;
+      --accent: #a3751e;
+    }
+    body {
+      margin: 0;
+      background: url('restroom.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Open Sans', Arial, sans-serif;
+      color: var(--text-light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    /* Ensure main content sits above floating images */
+    .navbar, .hero, .about-section, .footer {
+      position: relative;
+      z-index: 1;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+    }
+    .navbar {
+      background: transparent;
+      padding: 20px 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo img {
+      height: auto;
+      width: auto;
+      max-width: none;
+    }
+    .links a {
+      color: var(--text-light);
+      text-decoration: none;
+      margin-left: 38px;
+      font-size: 1.13em;
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-weight: 600;
+      letter-spacing: 1px;
+      transition: color 0.2s;
+    }
+    .links a:hover { color: var(--accent); }
+    .hero {
+      text-align: center;
+      padding: 72px 10px 38px;
+    }
+    .hero img {
+      display: block;
+      margin: 0 auto 10px;
+      height: auto;
+      width: auto;
+      max-width: none;
+    }
+    .hero-subtitle { font-size: 1.45em; margin-bottom: 16px; }
+    .tagline { font-size: 1.21em; margin-bottom: 34px; }
+    .hero-buttons { display: flex; justify-content: center; gap: 4px; margin-bottom: 0px; }
+    .btn {
+      display: inline-block;
+      background-image: url('logo2.png');
+      background-size: 40px 40px;
+      background-repeat: no-repeat;
+      background-position: 12px center;
+      background-color: rgba(0,0,0,0.6);
+      color: var(--white);
+      text-decoration: none;
+      padding: 14px 24px 14px 60px;  /* padding adjusted for icon */
+      border-radius: 50px;
+      font-size: 1.5em;
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-weight: bold;
+      transition: background-color 0.2s;
+    }
+    .about-section {
+      max-width: 680px;
+      margin: 0 auto 36px;
+      text-align: center;
+      font-size: 1.19em;
+      line-height: 1.72;
+    }
+    .about-section h2 { font-size: 2.1em; margin-bottom: 17px; font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; }
+    .footer { text-align: center; padding: 22px 0 14px; font-family: 'Montserrat', Arial, sans-serif; letter-spacing: 1.1px; margin-top: auto; }
+
+    /* Floating Solana images with higher opacity and animation */
+    .floating-solana {
+      position: absolute;
+      width: 100px;
+      opacity: 0.6;
+      pointer-events: none;
+      z-index: 0;
+      animation: float 6s ease-in-out infinite alternate;
+    }
+    .sol-1 { top: 120px; left: 30%; }
+    .sol-2 { top: 180px; right: 100px; }
+    .sol-3 { bottom: 120px; left: 100px; }
+    .sol-4 { bottom: 80px; right: 100px; }
+    .sol-5 { top: 50%; left: 15%; transform: translateY(-50%); }
+    .sol-6 { top: 50%; right: 15%; transform: translateY(-50%); }
+    @keyframes float { from { transform: translateY(0px); } to { transform: translateY(20px); } }
+    @media (max-width:700px) { .floating-solana { display: none; } }
+  </style>
+</head>
+<body>
+  <!-- Floating Solana coins -->
+  <img src="solano.png" class="floating-solana sol-1" alt="Solana Logo">
+  <img src="solano.png" class="floating-solana sol-2" alt="Solana Logo">
+  <img src="solano.png" class="floating-solana sol-3" alt="Solana Logo">
+  <img src="solano.png" class="floating-solana sol-4" alt="Solana Logo">
+  <img src="solano.png" class="floating-solana sol-5" alt="Solana Logo">
+  <img src="solano.png" class="floating-solana sol-6" alt="Solana Logo">
+
+  <div class="navbar">
+    <div class="logo">
+      <img src="logo2.png" alt="Logo">
+    </div>
+    <div class="links"></div>
+  </div>
+  <div class="hero">
+    <img src="logo1.png" alt="Logo1">
+    <div class="hero-subtitle">Pump.fun’s board reigns supreme—firstledger’s got nothing on us!</div>
+    <div class="tagline">Ditch the rest; join the best. Pump.fun or bust 🚽</div>
+    <div class="hero-buttons">
+      <a href="https://pump.fun/board" class="btn">Buy</a>
+    </div>
+  </div>
+  <div class="about-section">
+    <h2>What is XRPOO?</h2>
+    <p>Welcome to XRPOO, the only meme coin brave enough to embrace XRP’s true nature 💩. We’re here to turn that crappy reputation into comedic gold, all on Solana’s lightning-fast blockchain.</p>
+    <p>While XRP’s busy dropping loads, XRPOO is pumping bags of laughs and gains straight into your wallet.</p>
+    <p>Grab your throne, because Solana reigns supreme—and we’re the jesters lighting up the court. Let’s stink up the charts and reign together! 🚽👑</p>
+  </div>
+  <div class="footer">
+    Powered by questionable humor and Solana’s royal speed. XRPOO ® 2025
+  </div>
+</body>
+</html>
